@@ -69,6 +69,7 @@
               id="4-pessoas"
               name="quantidade_pessoas"
               value="4"
+              required
             />
             <label for="4-pessoas">4 Pessoas</label><br />
 
@@ -77,6 +78,7 @@
               id="6-pessoas"
               name="quantidade_pessoas"
               value="6"
+              required
             />
             <label for="6-pessoas">6 Pessoas</label>
             <p><b>Escolha o horário:</b></p>
@@ -96,6 +98,20 @@
             <input type="radio" id="horario-22" name="horario" value="22:00" />
             <label for="horario-22">A partir das 22:00 horas</label><br /><br />
             <input type="submit" value="Enviar Reserva" />
+
+            <p><label for="cidade">Escolha a cidade de origem</label></p>
+            <p>
+              <select id="cidade" name="cidade">
+                <option value="manhuaçu">Manhuaçu</option>
+                <option value="caratinga">Caratinga</option>
+                <option value="reduto">Reduto</option>
+              </select>
+            </p>
+            <p>Seus Dados estão corretos</p>
+            <input type="checkbox" id="Confimação" name="Confimo" />
+            <label for="Confirmo que meus dados estão corretos"
+              >Confirmo que meus dados estão corretos</label
+            >
           </form>
         </td>
       </tr>
