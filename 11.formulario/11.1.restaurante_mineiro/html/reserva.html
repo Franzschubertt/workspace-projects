@@ -13,11 +13,7 @@
           <a href="../index.html">Página Principal</a>
 
           <h2 align="center">Reservas</h2>
-          <form
-            action="mailto:contato@restaurantemineiro.com.br"
-            method="post"
-            enctype="text/plain"
-          >
+          <form action="" method="get">
             <p>
               <label for="nome"><b>Nome:</b></label
               ><br />
@@ -97,8 +93,6 @@
 
             <input type="radio" id="horario-22" name="horario" value="22:00" />
             <label for="horario-22">A partir das 22:00 horas</label><br /><br />
-            <input type="submit" value="Enviar Reserva" />
-
             <p><label for="cidade">Escolha a cidade de origem</label></p>
             <p>
               <select id="cidade" name="cidade">
@@ -107,13 +101,30 @@
                 <option value="reduto">Reduto</option>
               </select>
             </p>
+            <p>
+              <label for="atraso"
+              >Qual é a probabilidade de haver atrasos na chegada? (0 a 5):</label
+            >
+            <input type="text" id="nota" name="nota">
+              <p>
+              <input
+                type="range"
+                id="atraso"
+                name="atraso"
+                min="0"
+                max="5"
+                step="1"
+                value="0"
+              />5
+            </p>
+            </p>
             <p>Seus Dados estão corretos</p>
             <input type="checkbox" id="Confimação" name="Confimo" />
-            <label for="Confirmo que meus dados estão corretos"
+            <label for="Confimação"
               >Confirmo que meus dados estão corretos</label
             >
             <input type="reset" value="Limpar Formulário" />
-            <input type="submit" value="Enviar" />
+            <input type="submit" value="Enviar Reserva" />
           </form>
         </td>
       </tr>
