@@ -1,0 +1,10 @@
+.texto {
+  color: yellow;
+  background-color: blue;
+}
+.texto {
+  h1 {
+    color: red;
+    background-color: red;
+  }
+}
