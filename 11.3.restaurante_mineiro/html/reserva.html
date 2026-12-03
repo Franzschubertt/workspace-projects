@@ -17,105 +17,72 @@
             <fieldset>
               <legend>Informações Pessoais</legend>
               <p><strong>Nome:</strong></p>
-              <input type="text" name="nome" size="40">
-              <P><strong>Telefone de Contato</strong></P>
-              <input type="tel" name="ddd" placeholder="ddd" size="3" maxlength="2">
-              <input
-            </fieldset>
-            <p>
-              <label for="nome"><b>Nome:</b></label
-              ><br />
-              <input type="text" id="nome" name="nome" size="40" required />
-            </p>
-
-            <p>
-              <b>Telefone de Contato:</b><br />
-              <label for="ddd">DDD:</label>
+              <input type="text" name="nome" size="40" />
+              <p><strong>Telefone de Contato</strong></p>
               <input
                 type="tel"
-                id="ddd"
                 name="ddd"
-                placeholder="DDD"
-                size="5"
+                placeholder="ddd"
+                size="3"
                 maxlength="2"
-                required
               />
-              <label for="telefone">Telefone:</label>
               <input
                 type="tel"
-                id="telefone"
                 name="telefone"
-                placeholder="Telefone"
-                size="20"
-                required
+                placeholder="telefone"
+                size="15"
               />
-            </p>
+            </fieldset>
+            <fieldset>
+              <legend>Dados da reserva</legend>
+              <table border="0" width="100%">
+                <tr>
+                  <td valign="0" width="50%">
+                    <p><strong>Mesa para Quantas pessoas</strong></p>
+                    <input type="radio" id="p2" name="pessoas" value="2" />
+                    <label for="p2">2 Pessoa</label><br />
 
-            <p>
-              <label for="data"><b>Data da reserva:</b></label
-              ><br />
-              <input type="date" id="data" name="data" required />
-            </p>
+                    <input type="radio" id="p4" name="pessoas" value="4" />
+                    <label for="p4">2 Pessoas</label>
 
-            <p><b>Mesa para Quantas pessoas?</b></p>
+                    <input type="radio" id="p6" name="pessoas" value="6" />
+                    <label for="p6">6 Pessoas</label>
+                  </td>
+                  <td valig="top" width="50%" :>
+                    <p><strong>Escolha os horários de interesse</strong></p>
+                    <input type="checkbox" id="h18" name="horario" value="18" />
+                    <label for="h18">A partir das 18:00 horas</label><br />
 
-            <input
-              type="radio"
-              id="2-pessoas"
-              name="quantidade_pessoas"
-              value="2"
-              required
-            />
-            <label for="2-pessoas">2 Pessoas</label><br />
+                    <input type="checkbox" id="h20" name="horario" value="20" />
+                    <label for="h20">A partir das 20:00 horas</label><br />
 
-            <input
-              type="radio"
-              id="4-pessoas"
-              name="quantidade_pessoas"
-              value="4"
-              required
-            />
-            <label for="4-pessoas">4 Pessoas</label><br />
+                    <input type="checkbox" id="h22" name="horario" value="22" />
+                    <label for="h22">A partir das 22:00 horas</label><br />
+                  </td>
+                </tr>
+                <tr>
+                  <td valign="top">
+                    <p><strong>Escolha o dia da reserva</strong></p>
+                    <input type="date" name="data_reserva" />
+                    <input type="date" name="data_reserva" />
+                  </td>
+                </tr>
+              </table>
+            </fieldset>
 
-            <input
-              type="radio"
-              id="6-pessoas"
-              name="quantidade_pessoas"
-              value="6"
-              required
-            />
-            <label for="6-pessoas">6 Pessoas</label>
-            <p><b>Escolha o horário:</b></p>
+            <fieldset>
+              <legend>Fidelidade</legend>
+              <p>
+                <strong
+                  >Caso possua cartão de fidelidade, informe o número
+                  abaixo</strong
+                >
+              </p>
+              <input type="number" name="fidelidade" min="1000" max="9999" />
+            </fieldset>
 
-            <input
-              type="radio"
-              id="horario-18"
-              name="horario"
-              value="18:00"
-              required
-            />
-            <label for="horario-18">A partir das 18:00 horas</label><br />
-
-            <input type="radio" id="horario-20" name="horario" value="20:00" />
-            <label for="horario-20">A partir das 20:00 horas</label><br />
-
-            <input type="radio" id="horario-22" name="horario" value="22:00" />
-            <label for="horario-22">A partir das 22:00 horas</label><br /><br />
-            <p><label for="cidade">Escolha a cidade de origem</label></p>
-            <p>
-              <select id="cidade" name="cidade">
-                <option value="manhuaçu">Manhuaçu</option>
-                <option value="caratinga">Caratinga</option>
-                <option value="reduto">Reduto</option>
-              </select>
-            </p>
-            <p>Seus Dados estão corretos</p>
-            <input type="checkbox" id="Confimação" name="Confimo" />
-            <label for="Confimação"
-              >Confirmo que meus dados estão corretos</label
-            >
-            <input type="reset" value="Limpar Formulário" />
-            <input type="submit" value="Enviar Reserva" />
+            <br />
+            <input type="submit" value="Enviar reserva" />
           </form>
         </td>
       </tr>
