@@ -1,11 +1,17 @@
-.texto {
+p {
   color: yellow;
   background-color: blue;
 }
-.th {
+th {
   color: red;
 }
 table li {
+  color: green;
+}
+th {
+  color: red;
+}
+table {
   color: green;
 }
 th a {
